@@ -96,7 +96,7 @@ Traditional static reports fail to capture dynamic market behavior.
 ## 📊 Dashboard Preview
 
 🔗 **Live Dashboard:**
-👉 *PASTE YOUR TABLEAU PUBLIC LINK HERE*
+👉 (https://public.tableau.com/app/profile/venkatesh.p4666/viz/AlphaPulseInvestmentRiskandVolatilityMonitor/AlphaPulseInvestmentRiskVolatilityMonitor)
 
 ---
 
